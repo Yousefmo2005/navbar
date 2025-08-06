@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- المكتبه الي بجيب منها الايقون -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-logo">
+            <img src="./logo.png" alt="EduZone Logo">
+        </div>
+        <div class="nav-links">
+            <a href="#" class="nav-Home active">Home</a>
+            <a href="#" class="nav-Courses">Courses</a>
+            <a href="#" class="nav-Quizzes">Quizzes</a>
+            <a href="#" class="nav-Support">Support</a>
+        </div>
+        <div class="nav-login" id="login-area">
+            <!-- بيتغير تلقائيًا حسب حالة الدخول -->
+            <span id="login-btn">
+                <a href="#"><i class="fa-regular fa-user"></i> Login</a>
+            </span>
+        </div>
+
+        <!-- Navbar Menu For Media Query 990px -->
+        <i class="fa-solid fa-bars menu-icon" aria-label="Open Menu"></i>
+        <div class="navbar-menu">
+            <i class="fa-solid fa-xmark close-btn" aria-label="Close Menu"></i>
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./courses-home.html">Courses</a></li>
+                <li><a href="./quizzes-home.html">Quizzes</a></li>
+                <li><a href="./support.html">Support</a></li>
+            </ul>
+            <a href="./login.html" class="nav-login"><i class="fa-regular fa-user"></i> Login</a>
+        </div>
+    </nav>
+
+
+    <!-- Navbar Menu For Madia Query 990px -->
+    <script src="java.js"></script>
+</body>
+</html>
